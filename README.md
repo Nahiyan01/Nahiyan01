@@ -4,22 +4,25 @@
 ---
 
 ### 🧰 Tech Stack
-<img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff" alt="python" />
-<img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="linux" />
-<img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white" alt="C" />
-<img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white" alt="C++" />
-<img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white" alt="Java" />
-<img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" alt="Dart" />
-<img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter" />
-<img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white" alt="postgres" />
-<img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white" alt="sql-server" />
-<img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" alt="css" />
-<img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="javascript" />
-<img src="https://img.shields.io/badge/Django-%23092E20.svg?logo=django&logoColor=white" alt="django" />
-<img src="https://img.shields.io/badge/React_Native-%2320232a.svg?logo=react&logoColor=%2361DAFB" alt="react-native" />
-<img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff" alt="git" />
-<img src="https://img.shields.io/badge/tmux-1BB91F?logo=tmux&logoColor=fff" alt="tmux" />
-<img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff" alt="bash" />
+<div align="center">
+  <img src="https://img.shields.io/badge/Python-3776AB?logo=python&logoColor=fff" alt="python" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Linux-FCC624?logo=linux&logoColor=black" alt="linux" style="margin:4px" />
+  <img src="https://img.shields.io/badge/C-00599C?logo=c&logoColor=white" alt="C" style="margin:4px" />
+  <img src="https://img.shields.io/badge/C%2B%2B-00599C?logo=c%2B%2B&logoColor=white" alt="C++" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Java-007396?logo=java&logoColor=white" alt="Java" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Dart-0175C2?logo=dart&logoColor=white" alt="Dart" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Flutter-02569B?logo=flutter&logoColor=white" alt="Flutter" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Postgres-%23316192.svg?logo=postgresql&logoColor=white" alt="postgres" style="margin:4px" />
+  <img src="https://custom-icon-badges.demolab.com/badge/Microsoft%20SQL%20Server-CC2927?logo=mssqlserver-white&logoColor=white" alt="sql-server" style="margin:4px" />
+  <img src="https://img.shields.io/badge/CSS-1572B6?logo=css3&logoColor=white" alt="css" style="margin:4px" />
+  <img src="https://img.shields.io/badge/JavaScript-F7DF1E?logo=javascript&logoColor=black" alt="javascript" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Django-%23092E20.svg?logo=django&logoColor=white" alt="django" style="margin:4px" />
+  <img src="https://img.shields.io/badge/React_Native-%2320232a.svg?logo=react&logoColor=%2361DAFB" alt="react-native" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Git-F05032?logo=git&logoColor=fff" alt="git" style="margin:4px" />
+  <img src="https://img.shields.io/badge/tmux-1BB91F?logo=tmux&logoColor=fff" alt="tmux" style="margin:4px" />
+  <img src="https://img.shields.io/badge/Bash-4EAA25?logo=gnubash&logoColor=fff" alt="bash" style="margin:4px" />
+</div>
+
 
 ---
 
