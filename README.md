@@ -37,7 +37,7 @@ Currently exploring **anomaly detection for WhatsApp** and building location-awa
 
 ### 📫 Contact
 - **Email:** nazmusnahiyan@gmail.com  
-- **LinkedIn:** (link)  
+- **LinkedIn:** https://www.linkedin.com/in/nazmus-shakib-452998253/  
 - **GitHub:** https://github.com/nazmusnahiyan
 
 ---
