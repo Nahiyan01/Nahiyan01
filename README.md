@@ -1,5 +1,5 @@
 <h1 align="center">Hi — I'm Nazmus Shakib Nahiyan 👋</h1>
-<p align="center">CSE undergrad at NITER • Interested in Mobile apps, website development • Competitive programmer</p>
+<p align="center">CSE undergrad at NITER(A constituent institute of the University of Dhaka) • Interested in Mobile apps, website development • Competitive programmer</p>
 
 ---
 
